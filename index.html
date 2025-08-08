@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio de Junior Mejia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero-section">
+        <div class="hero-content">
+            <img src="yo.jpg" alt="Fotografía del Diseñador" class="profile-photo">
+            <h1>Junior Mejia</h1>
+            <p class="tagline">"El diseño no es solo lo que se ve y se siente, es cómo funciona."</p>
+        </div>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>Acerca de Mí</h2>
+            <p>Me llamo Junior, soy estudiante universitario, mi enfoque en el diseño gráfico es aprender algo nuevo cada dia, Mi objetivo es ayudarte a generar ideas, explorar conceptos y optimizar tus proyectos de diseño..</p>
+        </section>
+
+        <section id="portfolio">
+            <h2>Portafolio</h2>
+            <div class="gallery">
+                <div class="portfolio-item">
+                    <img src="Ley de Simetria.jpg" alt="Descripción del Proyecto 1">
+                    <div class="overlay">
+                        <h3>Proyecto 1</h3>
+                        <p>Breve descripción del proyecto.</p>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <img src="Arte con la Ley de continuidad.jpg" alt="Descripción del Proyecto 2">
+                    <div class="overlay">
+                        <h3>Proyecto 2</h3>
+                        <p>Breve descripción del proyecto.</p>
+                    </div>
+                </div>
+                </div>
+        </section>
+
+        <section id="contact">
+            <h2>Hablemos</h2>
+            <p>Si tienes un proyecto en mente o simplemente quieres saludar, envíame un mensaje.</p>
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="name">Nombre:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Mensaje:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit">Enviar Mensaje</button>
+            </form>
+            <div id="formStatus"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Junior Mejia. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
